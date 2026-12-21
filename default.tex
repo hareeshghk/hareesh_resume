@@ -1,0 +1,30 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[11pt, a4paper]{awesome-cv} % A4 paper size by default, use 'letterpaper' for US letter
+\input{resume-preamble.tex}
+
+\begin{document}
+
+\makecvheader % Print the header
+%----------------------------------------------------------------------------------------
+%	CV/RESUME CONTENT
+%	Each section is imported separately, open each file in turn to modify content
+%----------------------------------------------------------------------------------------
+\input{cv-sections/default/experience.tex}
+\input{cv-sections/default/education.tex}
+\input{cv-sections/default/skills.tex}
+% \vspace{-6mm}
+% \vspace{-4.0mm}
+% \skillsetstyle{More projects can be found at my \href{https://github.com/sairamkolla/TicTacToe}{\textbf{GitHub \ExternalLink}} profile.}
+%\newpage % Force a new page for looks
+% \vspace{-8mm}
+\input{cv-sections/default/honors.tex}
+% \input{cv-sections/default/projects.tex}
+%\input{cv-sections/default/presentation.tex}
+%\input{cv-sections/default/writing.tex}
+%\input{cv-sections/default/committees.tex}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
